@@ -36,7 +36,7 @@ The facts live in **`src/data/config.js`**: profile, links, skills, projects, ex
 | Texts the spam checker learns from | `src/data/messages.js` |
 | Résumé, link preview, favicon | `public/resume.pdf`, `public/share.jpg`, `public/favicon.svg` |
 
-After the first deploy, set the canonical link in `index.html` and give `og:image` the full address of `share.jpg`.
+If the site moves to another domain, change the canonical, `og:url` and `og:image` addresses in `index.html`.
 
 **Contact form**
 
