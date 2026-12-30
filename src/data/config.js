@@ -113,7 +113,7 @@ export const projects = [
   {
     title: 'Explainable meme classification',
     label: 'MuRIL, ViT, EasyOCR, LIME, SHAP',
-    line: 'Classifies Malayalam memes: EasyOCR and MuRIL read the text, ViT reads the image, and LIME, SHAP and Grad-CAM explain each call.',
+    line: 'Built to classify Malayalam memes, and tested so far on an English dataset. EasyOCR and MuRIL read the text, ViT reads the image, and LIME, SHAP and Grad-CAM explain each call.',
     art: 'meme',
     github: null,
     demo: null,
