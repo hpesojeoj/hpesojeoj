@@ -32,36 +32,35 @@ export const links = {
 export const formEndpoint = null
 
 /**
- * Skill groups, as on the résumé. `icon` is the tool's real logo file in /public/assets/icons
- * (fetched with the taste-skill icons.mjs script); a tool without a logo is shown by name only.
+ * Skill groups, as on the résumé.
  */
 export const skillGroups = [
   {
     title: 'Languages',
     items: [
-      { name: 'JavaScript', icon: 'javascript' },
-      { name: 'Python', icon: 'python' },
-      { name: 'Dart', icon: 'dart' },
+      { name: 'JavaScript' },
+      { name: 'Python' },
+      { name: 'Dart' },
       { name: 'SQL' },
-      { name: 'PHP', icon: 'php' },
-      { name: 'HTML', icon: 'html-5' },
+      { name: 'PHP' },
+      { name: 'HTML' },
       { name: 'CSS' },
     ],
   },
   {
     title: 'Frontend and mobile',
     items: [
-      { name: 'React', icon: 'react' },
+      { name: 'React' },
       { name: 'React Native' },
-      { name: 'Flutter', icon: 'flutter' },
+      { name: 'Flutter' },
     ],
   },
   {
     title: 'Backend',
     items: [
-      { name: 'Node.js', icon: 'nodejs' },
-      { name: 'Express.js', icon: 'express' },
-      { name: 'Flask', icon: 'flask' },
+      { name: 'Node.js' },
+      { name: 'Express.js' },
+      { name: 'Flask' },
       { name: 'REST APIs' },
       { name: 'Microservices' },
     ],
@@ -69,9 +68,9 @@ export const skillGroups = [
   {
     title: 'Databases',
     items: [
-      { name: 'MongoDB (Mongoose)', icon: 'mongodb' },
-      { name: 'PostgreSQL', icon: 'postgres' },
-      { name: 'MySQL', icon: 'mysql' },
+      { name: 'MongoDB (Mongoose)' },
+      { name: 'PostgreSQL' },
+      { name: 'MySQL' },
     ],
   },
   {
@@ -89,18 +88,18 @@ export const skillGroups = [
   {
     title: 'Tools and platforms',
     items: [
-      { name: 'Git', icon: 'git-icon' },
-      { name: 'GitHub', icon: 'github' },
-      { name: 'Docker', icon: 'docker' },
-      { name: 'Shopify', icon: 'shopify' },
-      { name: 'WordPress', icon: 'wordpress' },
+      { name: 'Git' },
+      { name: 'GitHub' },
+      { name: 'Docker' },
+      { name: 'Shopify' },
+      { name: 'WordPress' },
     ],
   },
 ]
 
 /**
- * Projects. `art` picks the screen drawn on the card (spam, meme, insta).
- * Set `github` or `demo` to a URL and the card becomes a link.
+ * Projects. `art` picks the drawing in src/components/Projects.jsx; 'spam' is the checker near the top
+ * of the page. Set `github` or `demo` to a URL and the project gets a link.
  */
 export const projects = [
   {
@@ -129,28 +128,28 @@ export const projects = [
   },
 ]
 
-/** Experience, newest first. */
+/** Experience, newest first. `short` is the name set large. */
 export const experience = [
   {
     role: 'Hospital IT Department Intern',
+    short: 'Medanta Hospital',
     org: 'Medanta Hospital, Gurugram',
     period: 'May to June 2026',
     line: 'Built an IT helpdesk ticketing system in Flutter with a Node.js and MongoDB backend in four weeks, with roles for staff, technicians and admins. Also worked on WebEMR, adding floor-based patient filtering for nurses.',
-    icons: ['flutter', 'nodejs', 'mongodb'],
   },
   {
     role: 'Freelance Web Developer',
+    short: 'Freelance',
     org: 'Shopify and WordPress',
     period: '2026 to now',
     line: 'Maintain the Shopify store for Bhaagyavaan, adding barcode serial-number tracking per delivery, and customise the WordPress site of Hotel Bobina, Gorakhpur.',
-    icons: ['shopify', 'wordpress'],
   },
   {
     role: 'Flutter Developer Intern',
+    short: 'ICT Academy',
     org: 'ICT Academy of Kerala, Technopark',
     period: 'June 2025',
     line: 'Built cross-platform mobile app features in Flutter and Dart with a mentor.',
-    icons: ['flutter', 'dart'],
   },
 ]
 

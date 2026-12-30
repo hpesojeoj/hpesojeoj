@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#4f7bff"/><stop offset=".55" stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/>
-    </linearGradient>
-  </defs>
-  <rect width="64" height="64" rx="16" fill="#0b0d12"/>
-  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" fill="none" stroke="url(#g)" stroke-width="3"/>
-  <path d="M27 18v20a8 8 0 0 1-12.5 6.6M45 18v20a8 8 0 0 1-12.5 6.6" fill="none" stroke="url(#g)" stroke-width="5.5" stroke-linecap="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><path fill="#7fe3d4" d="M0 0h64v64H0z"/><path fill="#101a4f" transform="translate(14 10)" d="M0 26.4H36A0 0 0 0 1 36 26.4V30.25A13.75 13.75 0 0 1 22.25 44H13.75A13.75 13.75 0 0 1 0 30.25V26.4A0 0 0 0 1 0 26.4ZM12.96 26.4A0 0 0 0 0 12.96 26.4V28.88A4.13 4.13 0 0 0 17.09 33H18.92A4.13 4.13 0 0 0 23.04 28.88V26.4A0 0 0 0 0 23.04 26.4ZM23.04 0H36A0 0 0 0 1 36 0V27.4A0 0 0 0 1 36 27.4H23.04A0 0 0 0 1 23.04 27.4V0A0 0 0 0 1 23.04 0Z"/></svg>

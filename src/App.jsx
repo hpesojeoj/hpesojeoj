@@ -1,29 +1,25 @@
 import Nav from './components/Nav'
 import Hero from './components/Hero'
-import Skills from './components/Skills'
-import Experience from './components/Experience'
+import Checker from './components/Checker'
+import Work from './components/Work'
 import Projects from './components/Projects'
-import SpamShield from './components/SpamShield'
 import About from './components/About'
-import Message from './components/Message'
-import Closing from './components/Closing'
+import Contact from './components/Contact'
+import Footer from './components/Footer'
 
-// The page is a stack of screens (taste-skill layout): the hero, then sections of one or two
-// screens each, then the close and the footer as one last screen.
 export default function App() {
   return (
     <>
       <Nav />
-      <main id="top">
+      <main id="main" tabIndex={-1}>
         <Hero />
-        <Skills />
-        <Experience />
+        <Checker />
+        <Work />
         <Projects />
-        <SpamShield />
         <About />
-        <Message />
+        <Contact />
       </main>
-      <Closing />
+      <Footer />
     </>
   )
 }

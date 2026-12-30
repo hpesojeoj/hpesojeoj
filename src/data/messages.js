@@ -1,5 +1,5 @@
 /**
- * Sample texts for the spam checker in the hero. They were written for this page, so nobody's real
+ * Sample texts for the spam checker. They were written for this page, so nobody's real
  * messages are on it. The model in src/lib/spam.js learns from these lists when the page loads:
  * add a line to either list and the checker changes.
  */
@@ -69,7 +69,7 @@ export const real = [
   'Your order from the canteen is ready to pick up',
 ]
 
-/** The checker's starting message, also the one the SpamShield section follows step by step. */
+/** The checker's starting message. */
 export const example = 'Congratulations, you have won a £500 voucher. Claim it within 24 hours.'
 
 /** One click fills the checker with one of these. */
