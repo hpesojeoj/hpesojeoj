@@ -1,82 +1,59 @@
-# Joe Joseph, developer portfolio
+# Hi, I'm Joe Joseph 👋
 
-A one-page portfolio built with **React 19 and Vite**. The design follows the big flat wordmark footers collected on [footer.design](https://www.footer.design/), and is built on two facts about the name:
+Computer Science and Engineering student at Amal Jyothi College of Engineering, Kerala, India. I build full-stack web and mobile apps, with a focus on backend development in JavaScript and Python and an interest in machine learning and NLP.
 
-- **JOE is spelled inside JOSEPH.** In the hero the second line starts as JOE, then S, P and H open up.
-- **`hpesojeoj`, the GitHub and LinkedIn handle, is the name backwards.** In the footer the letters change places to show it.
+## Projects
 
-What matters on the page stretches: the letter under the pointer, the words that sway the spam checker, the job being read.
+### Explainable Emotion and Offensive Meme Classification
+*Final-year project, in progress*
 
-## Run it locally
+A multimodal classifier that reads both the text and the image of a meme and predicts humour, sarcasm, offensiveness, motivation and overall sentiment. It is being built for Malayalam memes; the current proof of concept is trained on an English dataset.
 
-Requires Node.js 20 or newer.
+- EasyOCR extracts the text, MuRIL encodes the text and ViT encodes the image
+- LIME, SHAP and Grad-CAM for explaining predictions
 
-```bash
-npm install
-npm run dev        # http://localhost:5173
-```
+### SpamShield
 
-Other scripts:
+A full-stack spam detection system with web and mobile clients.
 
-```bash
-npm run build      # production build into dist/
-npm run preview    # serve the production build at http://localhost:4173
-npm run lint       # ESLint
-```
+- TF-IDF and Naive Bayes model served by a Flask ML service
+- Node.js/Express backend with MongoDB, a React web app and a React Native mobile app
 
-## Make it yours
+### IT Helpdesk Ticketing System
 
-The facts live in **`src/data/config.js`**: profile, links, skills, projects, experience, education and certifications. Set `github` or `demo` on a project to give it a link.
+A mobile app for raising and tracking IT support tickets, developed during my hospital IT internship.
 
-| What | Where |
-| --- | --- |
-| Colours, spacing, type | the top of `src/page.css` |
-| Letter shapes | `src/lib/glyphs.js` |
-| How the letters move | `src/lib/stretch.js` |
-| Texts the spam checker learns from | `src/data/messages.js` |
-| Résumé, link preview, favicon | `public/resume.pdf`, `public/share.jpg`, `public/favicon.svg` |
+- Flutter frontend with a Node.js and MongoDB backend
+- Role-based access for staff, technicians and admins, with in-app notifications
 
-If the site moves to another domain, change the canonical, `og:url` and `og:image` addresses in `index.html`.
+### WebEMR
 
-**Contact form**
+A hospital management system with a companion Android app, developed during my hospital IT internship.
 
-The form validates name, email, subject and message. To deliver messages:
+## Tech stack
 
-- Set `links.email` and the form opens the visitor's email app with the message filled in, **or**
-- Create a free form at [Formspree](https://formspree.io), then set `formEndpoint` to its URL (e.g. `https://formspree.io/f/abcdwxyz`) to send messages directly without leaving the page.
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 
-## Deploy to Vercel
+## Experience
 
-1. Push this folder to a GitHub repository.
-2. In [Vercel](https://vercel.com/new), import the repository. It detects Vite automatically (settings are also pinned in `vercel.json`: build `npm run build`, output `dist`).
-3. Click **Deploy**.
+- **Hospital IT Department Intern**, Medanta Hospital, Gurgaon (May 2026 – Jun 2026)
+- **Flutter Developer Intern**, ICT Academy, Technopark (Jun 2025)
 
-Or from the command line:
+## Also
 
-```bash
-npm i -g vercel
-vercel           # preview deployment
-vercel --prod    # production
-```
+- Member of the AI Club (Media Team) at Amal Jyothi, 2026–2027
+- Took part in three editions of the NASA Space Apps Challenge
+- NPTEL courses in DBMS and Cloud Computing
 
-Unknown URLs are served `dist/404.html`, the custom not-found page.
+## Get in touch
 
-## Project structure
-
-```
-├─ index.html          # metadata, fonts
-├─ 404.html            # not-found page
-├─ public/             # favicon, résumé, link preview
-└─ src/
-   ├─ data/            # config.js (the facts), messages.js (sample texts)
-   ├─ lib/             # glyphs.js, stretch.js (the lettering), spam.js (Naive Bayes on TF-IDF)
-   ├─ components/      # Nav, Hero, Checker, Work, Projects, About, Contact, Footer, Wordmark
-   ├─ page.css
-   ├─ main.jsx         # page entry
-   └─ notfound.jsx     # 404 entry
-```
-
-## Notes
-
-- With the system's **reduce motion** setting on, nothing animates and the full name shows at once.
-- Fonts: Archivo (variable width) and Anek Malayalam, from Google Fonts.
+[LinkedIn](https://linkedin.com/in/hpesojeoj)
